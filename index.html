@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Pastelitos</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenido a Pastelitos y algo más</h1>
+        <br>
+        <h2>Disfruta de nuestros maravillosos pasteles caseros con materiales de primera calidad y nuestras gelatinas decoradas</h2>
+        <nav>
+            <a href="#galeria">Galería</a>
+            <a href="#pedido">Pedido</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </header>
+
+    <!-- Galería -->
+    <section id="galeria">
+        <h2>Galería de Imágenes</h2>
+        <div class="galeria">
+            <img src="imagen1.jpeg" alt="Imagen 1" class="pequeña"><br>
+            <img src="imagen2.jpeg" alt="Imagen 2" class="pequeña"><br>
+            <img src="imagen3.jpeg" alt="Imagen 3" class="pequeña"><br>
+            <img src="imagen5.jpeg" alt="Imagen 5" class="pequeña"><br>
+            <img src="imagen6.jpeg" alt="Imagen 6" class="pequeña">
+        </div>
+    </section>
+
+    <!-- Formulario de pedidos -->
+    <section>
+        <h2>Formulario de Pedido</h2>
+        <form id="form-pedido" onsubmit="EnviarMensaje(); return false;">
+            <br>
+            <label>Nombre:<br><input type="text" id="nombre" required></label><br>
+
+            <label>Teléfono:<br><input type="tel" id="telefono" required></label><br>         
+
+            <label>Producto:<br>
+                <select id="producto">
+                    <option value="Pastel de zanahoria">Pastel de zanahoria</option>
+                    <option value="Pastel imposible">Pastel imposible</option>
+                    <option value="Gelatina flor roja">Gelatina flor roja</option>
+                    <option value="Gelatina flores amarillas">Gelatina flores amarillas</option>
+                    <option value="Gelatina de frutas">Gelatina de frutas</option>
+                </select>
+            </label><br><br>
+
+            <label>Cantidad:<br><input type="number" id="cantidad" min="1" required></label><br> 
+        
+            <button type="submit">Enviar Pedido</button>
+        </form>
+
+        <div id="mensaje-pedido"></div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Dirección: Lázaro Cárdenas #311</p>
+        <p>Email: bptg8511@gmail.com</p>
+        <p>Teléfono: +52 4341286993</p>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section id="faq">
+        <h2>Preguntas Frecuentes</h2>
+        <details>
+            <summary>¿Cuáles son los métodos de pago?</summary>
+            <p>Aceptamos tarjetas de crédito, débito y PayPal.</p>
+        </details>
+        <details>
+            <summary>¿Con cuánto tiempo de anticipación se hace el pedido?</summary>
+            <p>Todo pedido se realiza dos días antes con el 50% de anticipo.</p>
+        </details>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Mis Pastelitos</p>
+    </footer>
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+</script>
+     
+    
+</body>
+</html>
